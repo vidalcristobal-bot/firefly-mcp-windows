@@ -10,6 +10,8 @@ Local: macOS, Node v24.14.1, npm 11.11.0. No cuentas, credenciales reales, OAuth
 - Integridades: specs originales/erratas y fuentes/build del backend WEB sellados por hashes locales. No garantizan integridad frente a quien pueda modificar código y manifests juntos.
 - `npm audit --omit=dev`: revisión de wrapper y backend registrada en JSON locales; estado temporal del feed, no garantía de ausencia de fallos.
 
-La CI declarada usa Windows/Ubuntu y Node24 con mocks, sin secretos ni instalación de Chromium. Ver el resultado de Actions en cada commit publicado; este archivo no declara ejecución de CI ni Windows PASS anticipadamente.
+CI ejecutada y verificada en **Windows Server 2025 y Ubuntu** con Node24: [run 46953433199](https://github.com/vidalcristobal-bot/firefly-mcp-windows/actions/runs/46953433199), código `0b6d43d156a765681c21f350de625af530ceff48`. Ambos jobs terminaron en success. Windows confirmó los27 tests raíz, los31 tests WEB, smoke MCP16 y `INSTALAR-WINDOWS.ps1 -Prepare both -WhatIf`. Sin secretos Adobe, instalación de Chromium ni consumo.
+
+La primera CI detectó conversión LF/CRLF y una expectativa de ruta POSIX en una prueba; se corrigieron con `.gitattributes` y una expectativa de ruta portable, conservando intactos los hashes de las especificaciones y los controles de seguridad.
 
 Pendiente: runtime Windows humano, instalación Chromium en destino, versiones reales de los tres clientes, login/SSO/MFA, entitlements API por familia, comportamiento/outputs/facturación Adobe y cada flujo de UI real. La API cubre los contratos fijados; la WEB ofrece operaciones sobre controles observados, no una certificación de que todos los flujos/canvas sean automatizables.
