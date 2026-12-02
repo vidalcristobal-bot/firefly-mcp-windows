@@ -1,0 +1,29 @@
+{
+  "name": "firefly-mcp-windows-guarded",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP stdio local para Firefly con adaptadores desactivados y controles expl\u00edcitos",
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "start": "node dist/server.js",
+    "configure": "node scripts/configure.mjs",
+    "test:web": "node review/web/node_modules/vitest/vitest.mjs run --root review/web tests/hardened"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.1",
+    "typescript": "5.9.3"
+  },
+  "license": "Apache-2.0"
+}

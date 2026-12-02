@@ -1,0 +1,98 @@
+{
+  "patches": [
+    {
+      "pointer": "/components/schemas/AudioInput/required",
+      "expected": [
+        "url",
+        "mediaType"
+      ],
+      "replacement": [
+        "source",
+        "mediaType"
+      ],
+      "reason": "The declared properties and official request examples use source.url, not top-level url. The schema required list names a nonexistent property.",
+      "source": "https://raw.githubusercontent.com/AdobeDocs/ffs-audio-video-API/5cb1fac3ef383dff8c43f239b49b7e350577c797/static/openapi/audio-video-api.json#/components/examples/AudioInputToGenerateTranscriptFromSourceAudio"
+    },
+    {
+      "pointer": "/components/schemas/VideoInput/required",
+      "expected": [
+        "url",
+        "mediaType"
+      ],
+      "replacement": [
+        "source",
+        "mediaType"
+      ],
+      "reason": "The declared properties and official request examples use source.url, not top-level url. The schema required list names a nonexistent property.",
+      "source": "https://raw.githubusercontent.com/AdobeDocs/ffs-audio-video-API/5cb1fac3ef383dff8c43f239b49b7e350577c797/static/openapi/audio-video-api.json#/components/examples/VideoInputToGenerateTranscriptFromSourceVideo"
+    },
+    {
+      "pointer": "/components/schemas/TextSource",
+      "expected": {
+        "description": "Details of the text resource.",
+        "type": "string",
+        "properties": {
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "replacement": {
+        "description": "Details of the text resource.",
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "text"
+        ]
+      },
+      "reason": "Disambiguate official script.text and script.source.url request examples under oneOf. TextSource declares properties.text but type string; URLSource lacks its required source property. This preserves the two documented input variants rather than accepting both at once.",
+      "source": "https://raw.githubusercontent.com/AdobeDocs/ffs-audio-video-API/5cb1fac3ef383dff8c43f239b49b7e350577c797/static/openapi/audio-video-api.json#/components/examples/TextInputForSpeechGeneration"
+    },
+    {
+      "pointer": "/components/schemas/URLSource",
+      "expected": {
+        "type": "object",
+        "title": "Image or video background",
+        "properties": {
+          "source": {
+            "type": "object",
+            "properties": {
+              "url": {
+                "type": "string",
+                "format": "uri",
+                "description": "The pre-signed URL pointing to the resource to be used for avatar/speech generation."
+              }
+            },
+            "description": "Details of the source including a pre-signed URL. See the [list of allowed domains for storage](https://developer.adobe.com/audio-video-firefly-services/getting-started/storage-solutions/)."
+          }
+        }
+      },
+      "replacement": {
+        "type": "object",
+        "title": "Image or video background",
+        "properties": {
+          "source": {
+            "type": "object",
+            "properties": {
+              "url": {
+                "type": "string",
+                "format": "uri",
+                "description": "The pre-signed URL pointing to the resource to be used for avatar/speech generation."
+              }
+            },
+            "description": "Details of the source including a pre-signed URL. See the [list of allowed domains for storage](https://developer.adobe.com/audio-video-firefly-services/getting-started/storage-solutions/)."
+          }
+        },
+        "required": [
+          "source"
+        ]
+      },
+      "reason": "Disambiguate official script.text and script.source.url request examples under oneOf. TextSource declares properties.text but type string; URLSource lacks its required source property. This preserves the two documented input variants rather than accepting both at once.",
+      "source": "https://raw.githubusercontent.com/AdobeDocs/ffs-audio-video-API/5cb1fac3ef383dff8c43f239b49b7e350577c797/static/openapi/audio-video-api.json#/components/examples/URLInputForSpeechGeneration"
+    }
+  ]
+}

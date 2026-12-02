@@ -1,0 +1,211 @@
+[
+  {
+    "operation_id": "generateImagesV3Async",
+    "parameters": {
+      "path": {},
+      "query": {},
+      "header": {}
+    },
+    "content_type": "application/json",
+    "body": {
+      "prompt": "Synthetic"
+    }
+  },
+  {
+    "operation_id": "firefly_image_v5_generate_async_v4",
+    "parameters": {
+      "path": {},
+      "query": {},
+      "header": {
+        "x-model-version": "image5"
+      }
+    },
+    "content_type": "application/json",
+    "body": {
+      "prompt": "Synthetic"
+    }
+  },
+  {
+    "operation_id": "generateSimilarImagesV3Async",
+    "parameters": {
+      "path": {},
+      "query": {},
+      "header": {}
+    },
+    "content_type": "application/json",
+    "body": {
+      "image": {
+        "source": {}
+      }
+    }
+  },
+  {
+    "operation_id": "expandImagesV3Async",
+    "parameters": {
+      "path": {},
+      "query": {},
+      "header": {}
+    },
+    "content_type": "application/json",
+    "body": {
+      "image": {
+        "source": {}
+      }
+    }
+  },
+  {
+    "operation_id": "fillImagesV3Async",
+    "parameters": {
+      "path": {},
+      "query": {},
+      "header": {}
+    },
+    "content_type": "application/json",
+    "body": {
+      "image": {
+        "source": {}
+      },
+      "mask": {
+        "source": {}
+      }
+    }
+  },
+  {
+    "operation_id": "generateObjectCompositeV3Async",
+    "parameters": {
+      "path": {},
+      "query": {},
+      "header": {}
+    },
+    "content_type": "application/json",
+    "body": {
+      "image": {
+        "source": {}
+      },
+      "prompt": "Synthetic"
+    }
+  },
+  {
+    "operation_id": "preciseComposite",
+    "parameters": {
+      "path": {},
+      "query": {},
+      "header": {
+        "content-type": "application/json"
+      }
+    },
+    "content_type": "application/json",
+    "body": {
+      "background": {
+        "image": {
+          "source": {}
+        },
+        "fillAreaMask": {
+          "source": {}
+        }
+      },
+      "object": {
+        "image": {
+          "source": {}
+        }
+      }
+    }
+  },
+  {
+    "operation_id": "adaptiveComposite",
+    "parameters": {
+      "path": {},
+      "query": {},
+      "header": {
+        "content-type": "application/json"
+      }
+    },
+    "content_type": "application/json",
+    "body": {
+      "background": {
+        "image": {
+          "source": {}
+        },
+        "fillAreaMask": {
+          "source": {}
+        }
+      },
+      "object": {
+        "image": {
+          "source": {}
+        }
+      }
+    }
+  },
+  {
+    "operation_id": "preciseUpsamplerV3Async",
+    "parameters": {
+      "path": {},
+      "query": {},
+      "header": {}
+    },
+    "content_type": "application/json",
+    "body": {
+      "image": {
+        "source": {}
+      },
+      "seeds": [
+        1
+      ]
+    }
+  },
+  {
+    "operation_id": "generateVideoV3",
+    "parameters": {
+      "path": {},
+      "query": {},
+      "header": {
+        "x-model-version": "video1_standard"
+      }
+    },
+    "content_type": "application/json",
+    "body": {
+      "prompt": "Synthetic landscape"
+    }
+  },
+  {
+    "operation_id": "getCustomModels",
+    "parameters": {
+      "path": {},
+      "query": {},
+      "header": {
+        "x-request-id": "Synthetic"
+      }
+    }
+  },
+  {
+    "operation_id": "storageImageV2",
+    "parameters": {
+      "path": {},
+      "query": {},
+      "header": {}
+    },
+    "content_type": "image/jpeg",
+    "body": "asset_fixture_001"
+  },
+  {
+    "operation_id": "jobResultV3",
+    "parameters": {
+      "path": {
+        "jobId": "00000000-0000-4000-8000-000000000001"
+      },
+      "query": {},
+      "header": {}
+    }
+  },
+  {
+    "operation_id": "cancelJobV4",
+    "parameters": {
+      "path": {
+        "jobId": "00000000-0000-4000-8000-000000000001"
+      },
+      "query": {},
+      "header": {}
+    }
+  }
+]

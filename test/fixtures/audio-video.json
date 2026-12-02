@@ -1,0 +1,250 @@
+[
+  {
+    "operation_id": "voices",
+    "parameters": {
+      "path": {},
+      "query": {},
+      "header": {}
+    }
+  },
+  {
+    "operation_id": "generate-speech",
+    "parameters": {
+      "path": {},
+      "query": {},
+      "header": {}
+    },
+    "content_type": "application/json",
+    "body": {
+      "script": {
+        "text": "Hello from a synthetic test.",
+        "mediaType": "text/plain",
+        "localeCode": "en-US"
+      },
+      "voiceId": "synthetic-voice-id",
+      "output": {
+        "mediaType": "audio/wav"
+      }
+    }
+  },
+  {
+    "operation_id": "status",
+    "parameters": {
+      "path": {
+        "jobId": "00000000-0000-4000-8000-000000000001"
+      },
+      "query": {},
+      "header": {}
+    }
+  },
+  {
+    "operation_id": "template-describe",
+    "parameters": {
+      "path": {},
+      "query": {},
+      "header": {}
+    },
+    "content_type": "application/json",
+    "body": {
+      "source": {
+        "url": "https://fixtures.s3.amazonaws.com/firefly-test/template.mogrt"
+      }
+    }
+  },
+  {
+    "operation_id": "get-presets",
+    "parameters": {
+      "path": {},
+      "query": {},
+      "header": {}
+    }
+  },
+  {
+    "operation_id": "template-render",
+    "parameters": {
+      "path": {},
+      "query": {},
+      "header": {}
+    },
+    "content_type": "application/json",
+    "body": {
+      "source": {
+        "url": "https://fixtures.s3.amazonaws.com/firefly-test/template.mogrt"
+      },
+      "presets": [
+        {
+          "source": {
+            "presetId": "ffs_video_api_land_1080p_hq"
+          }
+        }
+      ],
+      "variations": [
+        {
+          "variables": [
+            {
+              "variableId": "synthetic-text-control",
+              "text": "Fixture title"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "operation_id": "cancel-render-job",
+    "parameters": {
+      "path": {
+        "jobId": "00000000-0000-4000-8000-000000000001"
+      },
+      "query": {},
+      "header": {}
+    }
+  },
+  {
+    "operation_id": "list-render-jobs",
+    "parameters": {
+      "path": {},
+      "query": {
+        "limit": 1
+      },
+      "header": {}
+    }
+  },
+  {
+    "operation_id": "generate-reframed-video",
+    "parameters": {
+      "path": {},
+      "query": {},
+      "header": {}
+    },
+    "content_type": "application/json",
+    "body": {
+      "video": {
+        "source": {
+          "url": "https://fixtures.s3.amazonaws.com/firefly-test/input.mp4"
+        },
+        "mediaType": "video/mp4"
+      },
+      "outputConfig": {
+        "aspectRatios": [
+          "9:16"
+        ]
+      }
+    }
+  },
+  {
+    "operation_id": "transcribe",
+    "parameters": {
+      "path": {},
+      "query": {},
+      "header": {}
+    },
+    "content_type": "application/json",
+    "body": {
+      "audio": {
+        "source": {
+          "url": "https://fixtures.s3.amazonaws.com/firefly-test/input.wav"
+        },
+        "mediaType": "audio/wav"
+      },
+      "targetLocaleCodes": [
+        "es-ES"
+      ],
+      "captions": {
+        "targetFormats": [
+          "SRT"
+        ]
+      }
+    }
+  },
+  {
+    "operation_id": "dub",
+    "parameters": {
+      "path": {},
+      "query": {},
+      "header": {}
+    },
+    "content_type": "application/json",
+    "body": {
+      "video": {
+        "source": {
+          "url": "https://fixtures.s3.amazonaws.com/firefly-test/input.mp4"
+        },
+        "mediaType": "video/mp4"
+      },
+      "targetLocaleCodes": [
+        "es-ES"
+      ],
+      "lipSync": true
+    }
+  },
+  {
+    "operation_id": "avatars",
+    "parameters": {
+      "path": {},
+      "query": {},
+      "header": {}
+    }
+  },
+  {
+    "operation_id": "generate-reframed-video-v2",
+    "parameters": {
+      "path": {},
+      "query": {},
+      "header": {}
+    },
+    "content_type": "application/json",
+    "body": {
+      "video": {
+        "source": {
+          "url": "https://fixtures.s3.amazonaws.com/firefly-test/input.mp4"
+        }
+      },
+      "output": {
+        "format": {
+          "media": "mp4",
+          "sidecar": "otio"
+        },
+        "renditions": [
+          {
+            "aspectRatio": {
+              "x": 9,
+              "y": 16
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "operation_id": "job-result-v2",
+    "parameters": {
+      "path": {
+        "jobId": "00000000-0000-4000-8000-000000000001"
+      },
+      "query": {},
+      "header": {}
+    }
+  },
+  {
+    "operation_id": "generate-avatar",
+    "parameters": {
+      "path": {},
+      "query": {},
+      "header": {}
+    },
+    "content_type": "application/json",
+    "body": {
+      "script": {
+        "text": "A synthetic avatar test.",
+        "mediaType": "text/plain",
+        "localeCode": "en-US"
+      },
+      "voiceId": "synthetic-voice-id",
+      "avatarId": "synthetic-avatar-id",
+      "output": {
+        "mediaType": "video/mp4"
+      }
+    }
+  }
+]

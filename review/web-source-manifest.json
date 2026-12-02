@@ -1,0 +1,12 @@
+{
+  "upstream_commit": "2942e6b306fef2a7a5c91a6b20c74ac4cec56b94",
+  "local_fork": true,
+  "files": {
+    "package.json": "585ee2d4d9dddfbe4306cc8b4591a5f457c03b620359c9952d710a8d019ac680",
+    "package-lock.json": "83a84ec6ed05aeb1b93d7a2e991e35d99c559437b333ed99af4e39d026cb67d6",
+    "tsconfig.json": "93d6da34639036fbf117eec173953c547a33e0e064c257dadf1d76c520108323",
+    "LICENSE": "525f8013e7683db068db48630c207e865c1450c176b1fe75fef2c10c963be2e5",
+    "src/server.ts": "c302a3d9aaa769e312259509590c08bcac5baa5d9c9a7b997266899a82768714",
+    "src/hardened.ts": "97c6602ab305673713ffa4b9c1162d2b485681bedff681c75ece54e9f96cc597"
+  }
+}

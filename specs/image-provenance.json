@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/AdobeDocs/ffs-firefly-api",
+  "commit": "1027f559cdb1509a61b34e2f2da9618ec431f2cb",
+  "source_url": "https://raw.githubusercontent.com/AdobeDocs/ffs-firefly-api/1027f559cdb1509a61b34e2f2da9618ec431f2cb/static/firefly-api.json",
+  "sha256": "915646d1e2408a13dcf7668be3d178a0b442836040f1238bae34142dc9f4a444",
+  "license": "Apache-2.0",
+  "retrieved_utc": "2026-12-02",
+  "local_changes": "None; original OpenAPI preserved"
+}

@@ -1,0 +1,14 @@
+node_modules/
+review/*/node_modules/
+review/*/dist/
+review/*/.git/
+config/generated/
+.upstream-build.json
+*.log
+.env
+
+.npm-cache*/
+.env*
+profile/
+downloads/
+*.zip

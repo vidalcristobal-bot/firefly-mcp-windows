@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "firefly-local": {
+      "command": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "C:\\Tools\\firefly-mcp\\dist\\server.js"
+      ],
+      "env": {
+        "FIREFLY_API_ENABLED": "false",
+        "FIREFLY_IMAGE_ENABLED": "false",
+        "FIREFLY_AUDIO_VIDEO_ENABLED": "false",
+        "FIREFLY_WEB_ENABLED": "false",
+        "FIREFLY_ALLOW_GENERATION": "false",
+        "FIREFLY_MAX_GENERATIONS": "3",
+        "FIREFLY_MAX_WEB_ACTIONS": "30"
+      }
+    }
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "repository": "https://github.com/AdobeDocs/ffs-audio-video-API",
+  "commit": "5cb1fac3ef383dff8c43f239b49b7e350577c797",
+  "source_url": "https://raw.githubusercontent.com/AdobeDocs/ffs-audio-video-API/5cb1fac3ef383dff8c43f239b49b7e350577c797/static/openapi/audio-video-api.json",
+  "source_path": "static/openapi/audio-video-api.json",
+  "sha256": "084afcfca6a2fc222d4170165fc91bdcd3dcec8424e39074e5eb55eeac9e1dd2",
+  "retrieved_utc": "2026-12-02T19:05:54.151522+00:00",
+  "license": "Apache-2.0",
+  "license_url": "https://github.com/AdobeDocs/ffs-audio-video-API/blob/5cb1fac3ef383dff8c43f239b49b7e350577c797/LICENSE",
+  "attribution": "AdobeDocs/ffs-audio-video-API \u2014 Firefly Services Audio and Video API. Original OpenAPI bytes unmodified; Adobe trademarks belong to Adobe. Licensed under Apache License 2.0; retain the upstream license on redistribution.",
+  "servers": [
+    {
+      "url": "https://audio-video-api.adobe.io",
+      "description": "Production server."
+    }
+  ],
+  "security": [
+    {
+      "AccessToken": [],
+      "X-Api-Key": []
+    }
+  ],
+  "security_schemes": {
+    "AccessToken": {
+      "type": "http",
+      "scheme": "bearer",
+      "description": "The Adobe-generated access token, S2S format."
+    },
+    "X-Api-Key": {
+      "type": "apiKey",
+      "name": "x-api-key",
+      "in": "header",
+      "description": "The client ID for authentication."
+    }
+  },
+  "auth": {
+    "token_url": "https://ims-na1.adobelogin.com/ims/token/v3",
+    "method": "POST",
+    "content_type": "application/x-www-form-urlencoded",
+    "grant_type": "client_credentials",
+    "scopes": [
+      "openid",
+      "AdobeID",
+      "firefly_api",
+      "ff_apis"
+    ],
+    "source": "https://developer.adobe.com/audio-video-firefly-services/getting-started/",
+    "entitlement_required": true,
+    "tls_note": "Translate/Lip Sync requires another Firefly Services API card in the Developer Console project per Adobe auth guide."
+  },
+  "asset_storage": {
+    "public_upload_operation_in_this_spec": false,
+    "required_for_media": "Caller-owned pre-signed storage URL; do not send audio/video to the image upload endpoint.",
+    "allowed_domains": [
+      "amazonaws.com",
+      "windows.net",
+      "dropboxusercontent.com",
+      "frame.io",
+      "cloudfront.net",
+      "drive.google.com",
+      "adobe.io"
+    ],
+    "source": "https://developer.adobe.com/audio-video-firefly-services/getting-started/storage-solutions/"
+  },
+  "operations": [
+    {
+      "operation_id": "voices",
+      "method": "GET",
+      "path": "/v1/voices",
+      "request_content_types": []
+    },
+    {
+      "operation_id": "generate-speech",
+      "method": "POST",
+      "path": "/v1/generate-speech",
+      "request_content_types": [
+        "application/json"
+      ]
+    },
+    {
+      "operation_id": "status",
+      "method": "GET",
+      "path": "/v1/status/{jobId}",
+      "request_content_types": []
+    },
+    {
+      "operation_id": "template-describe",
+      "method": "POST",
+      "path": "/v1/templates/describe",
+      "request_content_types": [
+        "application/json"
+      ]
+    },
+    {
+      "operation_id": "get-presets",
+      "method": "GET",
+      "path": "/v1/presets",
+      "request_content_types": []
+    },
+    {
+      "operation_id": "template-render",
+      "method": "POST",
+      "path": "/v1/templates/render",
+      "request_content_types": [
+        "application/json"
+      ]
+    },
+    {
+      "operation_id": "cancel-render-job",
+      "method": "PUT",
+      "path": "/v1/cancel/{jobId}",
+      "request_content_types": []
+    },
+    {
+      "operation_id": "list-render-jobs",
+      "method": "GET",
+      "path": "/v1/templates/render-jobs",
+      "request_content_types": []
+    },
+    {
+      "operation_id": "generate-reframed-video",
+      "method": "POST",
+      "path": "/v1/reframe",
+      "request_content_types": [
+        "application/json"
+      ]
+    },
+    {
+      "operation_id": "transcribe",
+      "method": "POST",
+      "path": "/v1/transcribe",
+      "request_content_types": [
+        "application/json"
+      ]
+    },
+    {
+      "operation_id": "dub",
+      "method": "POST",
+      "path": "/v1/dub",
+      "request_content_types": [
+        "application/json"
+      ]
+    },
+    {
+      "operation_id": "avatars",
+      "method": "GET",
+      "path": "/v1/avatars",
+      "request_content_types": []
+    },
+    {
+      "operation_id": "generate-reframed-video-v2",
+      "method": "POST",
+      "path": "/v2/reframe",
+      "request_content_types": [
+        "application/json"
+      ]
+    },
+    {
+      "operation_id": "job-result-v2",
+      "method": "GET",
+      "path": "/v2/status/{jobId}",
+      "request_content_types": []
+    },
+    {
+      "operation_id": "generate-avatar",
+      "method": "POST",
+      "path": "/v1/generate-avatar",
+      "request_content_types": [
+        "application/json"
+      ]
+    }
+  ]
+}
