@@ -46,3 +46,7 @@ jobs:
         run: npm run build --prefix review/web
       - name: Test assisted web adapter with browser doubles
         run: npm run test:web
+      - name: Parse Windows installer and verify plan-only execution
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: ./INSTALAR-WINDOWS.ps1 -Prepare both -WhatIf

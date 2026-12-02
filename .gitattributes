@@ -1,0 +1,3 @@
+# Keep hashes of reviewed sources/specifications identical on Windows and Unix.
+* text=auto eol=lf
+*.cmd text eol=crlf
